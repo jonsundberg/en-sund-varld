@@ -37,8 +37,16 @@ export const MOTEN_SENAST_ANDRAD = '2026-11-22';
 export const VISION_SENAST_ANDRAD = '2026-11-01';
 export const EKOBYAR_SENAST_ANDRAD = '2026-10-07';
 export const STUDIEBESOK_SENAST_ANDRAD = '2026-10-27';
+export const STADGAR_SENAST_ANDRAD = '2026-11-30';
 
 export const arbetsytaSektioner: ArbetsytaSektion[] = [
+  {
+    href: '/arbetsyta/stadgar/',
+    titel: 'Förslag till stadgar',
+    beskrivning: 'Utkast till stadgar för föreningen under bildande. Diskuteras på mötet 3 december 2026.',
+    status: 'utkast',
+    senastAndrad: STADGAR_SENAST_ANDRAD,
+  },
   {
     href: '/arbetsyta/vision/',
     titel: 'Vision och principer',
