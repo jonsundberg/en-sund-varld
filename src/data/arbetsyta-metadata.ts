@@ -43,7 +43,7 @@ export const arbetsytaSektioner: ArbetsytaSektion[] = [
   {
     href: '/stadgar',
     titel: 'Förslag till stadgar',
-    beskrivning: 'Komplett förslag 30 november 2026. Diskuteras på mötet 3 december. Inget är beslutat.',
+    beskrivning: 'Komplett förslag 30 november 2026. Inget är beslutat.',
     status: 'utkast',
     senastAndrad: STADGAR_SENAST_ANDRAD,
   },
