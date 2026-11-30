@@ -1,0 +1,160 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { STADGAR_SENAST_ANDRAD, formatDatumSvenska } from '../../../data/arbetsyta-metadata';
+
+const metadata = {
+  titel: 'Förslag till stadgar',
+  datum: STADGAR_SENAST_ANDRAD,
+  status: 'utkast',
+};
+---
+
+<BaseLayout
+  title="Förslag till stadgar. Styrelsens arbetsyta"
+  description="Stadgeförslaget finns på föreningens stadgesida. Föreningen är under bildande. Inget är beslutat."
+>
+  <article class="arbetsyta-doc container">
+    <header class="doc-header">
+      <p class="breadcrumb">
+        <a href="/arbetsyta/">Arbetsyta</a> / Förslag till stadgar
+      </p>
+      <div class="doc-meta">
+        <span class="doc-status doc-status--utkast">Utkast</span>
+        <span class="doc-date">Uppdaterad {formatDatumSvenska(metadata.datum)}</span>
+      </div>
+      <h1>{metadata.titel}</h1>
+    </header>
+
+    <aside class="forslag-banner" aria-labelledby="forslag-banner-heading">
+      <p class="section-label" id="forslag-banner-heading">Förslag, inte beslutat</p>
+      <p>
+        Det kompletta förslaget till stadgar ligger på föreningens stadgesida,
+        så att det bara finns en version. Föreningen är under bildande.
+        Inget är beslutat.
+      </p>
+    </aside>
+
+    <p class="doc-lead">
+      Läs förslaget, ladda ner PDF:en och se bilagan om vad som ändrats
+      jämfört med Ines utkast.
+    </p>
+
+    <p>
+      <a href="/stadgar" class="btn btn-primary">Till stadgeförslaget</a>
+    </p>
+
+    <nav class="doc-nav" aria-label="Navigering arbetsyta">
+      <a href="/arbetsyta/" class="btn btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+        Tillbaka till arbetsytan
+      </a>
+    </nav>
+  </article>
+</BaseLayout>
+
+<style>
+  .arbetsyta-doc {
+    padding-block: var(--space-xl) var(--space-2xl);
+    max-width: var(--max-width-prose);
+  }
+
+  .doc-header {
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-lg);
+    border-bottom: 2px solid var(--border);
+  }
+
+  .breadcrumb {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    margin-bottom: var(--space-sm);
+  }
+
+  .breadcrumb a {
+    color: var(--text-muted);
+  }
+
+  .doc-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+  }
+
+  .doc-status {
+    display: inline-block;
+    font-size: 0.625rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+  }
+
+  .doc-status--utkast {
+    background: var(--coral-light);
+    color: #7a3d20;
+    border: 1px solid var(--coral);
+  }
+
+  .doc-date {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+  }
+
+  h1 {
+    font-size: var(--text-4xl);
+    margin-bottom: 0;
+  }
+
+  .forslag-banner {
+    background: var(--coral-light);
+    border: 1px solid var(--coral);
+    border-radius: var(--radius-lg);
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+  }
+
+  .forslag-banner .section-label {
+    color: #7a3d20;
+  }
+
+  .forslag-banner p {
+    color: var(--text);
+    margin-bottom: 0;
+    line-height: 1.6;
+  }
+
+  .doc-lead {
+    font-size: var(--text-lg);
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: var(--space-md);
+  }
+
+  .arbetsyta-doc a:focus-visible {
+    outline: 2px solid var(--deep-forest);
+    outline-offset: 3px;
+    border-radius: var(--radius-sm);
+  }
+
+  .doc-nav {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--border);
+  }
+
+  .doc-nav .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: var(--text-3xl);
+    }
+  }
+</style>
