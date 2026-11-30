@@ -41,9 +41,9 @@ export const STADGAR_SENAST_ANDRAD = '2026-11-30';
 
 export const arbetsytaSektioner: ArbetsytaSektion[] = [
   {
-    href: '/arbetsyta/stadgar/',
+    href: '/stadgar',
     titel: 'Förslag till stadgar',
-    beskrivning: 'Utkast till stadgar för föreningen under bildande. Diskuteras på mötet 3 december 2026.',
+    beskrivning: 'Komplett förslag 30 november 2026. Diskuteras på mötet 3 december. Inget är beslutat.',
     status: 'utkast',
     senastAndrad: STADGAR_SENAST_ANDRAD,
   },
