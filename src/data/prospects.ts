@@ -317,10 +317,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '4,45 Mkr',
     prisNum: 4450000,
     byggnader: 'Nej',
-    status: 'aktiv',
+    status: 'parkerad',
     kategori: 'primär',
+    buddatum: 'Borttagen 7 dec 2026',
     url: 'https://www.skogsfastigheter.se/vastmanland/sala/sala-isatra-34-1032',
     flaggor: [
+      { text: 'Borttagen 7 dec 2026', typ: 'varning' },
       { text: 'Acceptpris', typ: 'info' },
       { text: 'Ingen befintlig bebyggelse', typ: 'info' },
       { text: 'Ren skogsfastighet', typ: 'info' },
@@ -1157,10 +1159,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '1,4 Mkr',
     prisNum: 1400000,
     byggnader: 'Obebyggd',
-    status: 'andrahand',
+    status: 'parkerad',
     kategori: 'sekundär',
+    buddatum: 'Borttagen 7 dec 2026',
     url: 'https://www.hemnet.se/bostad/gard-sandvikens-kommun-landtjarn-21890070',
     flaggor: [
+      { text: 'Borttagen 7 dec 2026', typ: 'varning' },
       { text: 'Attraktivt pris (1,4 Mkr)', typ: 'positiv' },
       { text: '4 skiften', typ: 'varning' },
       { text: 'Svag för by (splittrad mark)', typ: 'varning' },
@@ -2309,13 +2313,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '6,5 Mkr',
     prisNum: 6500000,
     byggnader: 'Två bostadshus',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'primär',
     buddatum: 'Anbudsdag 14 dec 2026',
     saljartyp: 'Juridisk säljare',
     url: 'https://areal.se/fastighet/gard-med-skog-juridisk-saljare-vastmanland-fagersta/',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: 'Anbudsdag 14 dec 2026', typ: 'info' },
       { text: 'Juridisk säljare, kan köpas av juridisk person', typ: 'positiv' },
       { text: 'Stor areal (92 ha, varav 74 ha skog)', typ: 'positiv' },
@@ -2409,11 +2412,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '7,9 Mkr (högsta bud 7,6 Mkr)',
     prisNum: 7900000,
     byggnader: 'Mangård + ekonomi',
-    status: 'aktiv',
+    status: 'parkerad',
     kategori: 'primär',
-    buddatum: 'Budgivning pågår, högsta bud 7,6 Mkr',
+    buddatum: 'Borttagen 7 dec 2026',
     url: 'https://carlssonring.se/objekt/tegelbacken-gottrora/',
     flaggor: [
+      { text: 'Borttagen 7 dec 2026', typ: 'varning' },
       { text: 'Inom nytt tak (8 Mkr)', typ: 'info' },
       { text: 'Budgivning pågår, högsta bud 7,6 Mkr', typ: 'varning' },
       { text: 'Del av fastigheten inom detaljplan', typ: 'varning' },
@@ -2506,10 +2510,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '5,85 Mkr',
     prisNum: 5850000,
     byggnader: '17 byggnader, kulturmiljö',
-    status: 'aktiv',
+    status: 'parkerad',
     kategori: 'primär',
+    buddatum: 'Såld 7 dec 2026',
     url: 'https://www.hemnet.se/bostad/gard-avesta-kommun-ollasgarden-21717065',
     flaggor: [
+      { text: 'Såld 7 dec 2026', typ: 'varning' },
       { text: 'Inom nytt tak (8 Mkr)', typ: 'info' },
       { text: '17 byggnader, kulturmiljö', typ: 'info' },
       { text: 'Bra areal (38 ha)', typ: 'positiv' },
@@ -2825,11 +2831,10 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '6,995 Mkr',
     prisNum: 6995000,
     byggnader: 'Hus 138 m²',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'primär',
     url: 'https://www.hemnet.se/bostad/gard-6rum-nykoping-sodermanland-nykopings-kommun-nikolai-nytorp-1-22069179',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: 'Ca 1 h 15 från Stockholm', typ: 'positiv' },
       { text: 'Hus 138 m²', typ: 'positiv' },
       { text: 'Bra areal (30,6 ha)', typ: 'positiv' },
@@ -2856,11 +2861,10 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '7,0 Mkr',
     prisNum: 7000000,
     byggnader: 'Hus från 1980',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'nara-primar',
     url: 'https://www.hemnet.se/bostad/villa-6rum-osteraker-vingakers-kommun-valltrand-2-21627100',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: 'Nära Låttern, möjligt strandskydd', typ: 'varning' },
       { text: 'Hus från 1980', typ: 'info' },
       { text: 'Ca 16 ha skog av 27,8 ha', typ: 'info' },
@@ -2889,11 +2893,10 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '6,5 Mkr',
     prisNum: 6500000,
     byggnader: 'Villa, ladugård ca 500 m², ridhus 20x40 och maskinhall',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'grobund',
     url: 'https://www.hemnet.se/bostad/gard-8rum-arsunda-sandvikens-kommun-stormursvagen-29-21720443',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: '42 ha åker och hage, ingen skog', typ: 'info' },
       { text: 'Gränsfall restid, ca 2 h från Stockholm', typ: 'info' },
       { text: 'Villa, ladugård ca 500 m², ridhus 20x40 och maskinhall', typ: 'info' },
@@ -2909,6 +2912,80 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     djupdyk: undefined,
     nastaSteg: [
       { id: 'sm29-1', text: 'Begär komplett prospekt', done: false },
+    ],
+  },
+  // ============================================================
+  // NYA OBJEKT 7 dec 2026
+  // ============================================================
+  {
+    slug: 'gunnilbo-5a-5b-skinnskatteberg',
+    namn: 'Gunnilbo 5A & 5B',
+    kommun: 'Skinnskatteberg',
+    lan: 'Västmanlands län',
+    ha: '16,5 (mest åker och bete)',
+    haNum: 16.5,
+    pris: 'Pris saknas (kommande)',
+    prisNum: 0,
+    byggnader: 'Två boningshus och ladugård',
+    status: 'ny',
+    kategori: 'sekundär',
+    buddatum: 'Kommande',
+    url: 'https://ludvig.se/fastigheter/ggt-njn-gard-om-16-ha-med-tva-boningshus/',
+    flaggor: [
+      { text: 'NY denna vecka', typ: 'info' },
+      { text: 'Pris saknas, kommande', typ: 'info' },
+      { text: 'Gränsfall restid, ca 2 h från Stockholm', typ: 'info' },
+      { text: 'Troligt strandskydd vid Gunnilboån', typ: 'varning' },
+      { text: '16,5 ha, mest åker och bete', typ: 'info' },
+      { text: 'Två boningshus och ladugård', typ: 'positiv' },
+      { text: 'Ludvig & Co', typ: 'info' },
+    ],
+    kalkyl: {
+      kopfasPerHh: 0,
+      rekommenderadVA: 'övre',
+      vaKostnadPerHh: { sparsamt: 168, bas: 218, ovre: 293 },
+      manadskostnadBas: 0,
+      manadskostnadStress: 0,
+      noter: 'Pris okänt, kalkyl ej möjlig. Troligt strandskydd vid Gunnilboån, därför övre VA.',
+    },
+    djupdyk: 'Gränsfall ca 2 h restid från Stockholm. Troligt strandskydd vid Gunnilboån. Pris saknas, objektet är kommande.',
+    nastaSteg: [
+      { id: 'gu1', text: 'Följ när pris publiceras', done: false },
+      { id: 'gu2', text: 'Begär komplett prospekt', done: false },
+      { id: 'gu3', text: 'Undersök strandskydd vid Gunnilboån', done: false },
+    ],
+  },
+  {
+    slug: 'lundby-gard-holo',
+    namn: 'Lundby gård',
+    kommun: 'Södertälje (Hölö)',
+    lan: 'Stockholms län',
+    ha: '14,5',
+    haNum: 14.5,
+    pris: '7,995 Mkr',
+    prisNum: 7995000,
+    byggnader: 'Bostad 160 m², stall och ekonomibyggnader',
+    status: 'aktiv',
+    kategori: 'grobund',
+    buddatum: 'Kommande',
+    url: 'https://www.hemnet.se/bostad/gard-4rum-holo-sodertalje-kommun-lundby-gard-21712754',
+    flaggor: [
+      { text: 'Kommande', typ: 'info' },
+      { text: 'Hästgård, 14,5 ha', typ: 'info' },
+      { text: 'Ca 1 h från Stockholm', typ: 'positiv' },
+      { text: 'Svensk Fastighetsförmedling', typ: 'info' },
+    ],
+    kalkyl: {
+      kopfasPerHh: beraknaKopfas(7995000),
+      rekommenderadVA: 'bas',
+      vaKostnadPerHh: { sparsamt: 168, bas: 218, ovre: 293 },
+      manadskostnadBas: beraknaManadskostnadBas(7995000),
+      manadskostnadStress: beraknaManadskostnadStress(7995000),
+    },
+    djupdyk: undefined,
+    nastaSteg: [
+      { id: 'lg1', text: 'Följ när försäljningen publiceras', done: false },
+      { id: 'lg2', text: 'Begär komplett prospekt', done: false },
     ],
   },
 ];
@@ -2981,6 +3058,9 @@ export function listKortStatus(p: Prospekt): string | undefined {
   }
   if (hay.includes('auktion')) {
     return 'Auktion';
+  }
+  if (hay.includes('kommande')) {
+    return 'Kommande';
   }
   return undefined;
 }
