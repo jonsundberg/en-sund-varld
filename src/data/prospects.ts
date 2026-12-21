@@ -36,6 +36,7 @@ export interface Prospekt {
   status: Status;
   kategori: Kategori;
   url: string;
+  extraLankar?: { etikett: string; url: string }[];
   buddatum?: string;
   saljartyp?: string;
   flaggor: Flagga[];
@@ -1122,11 +1123,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '4,8 Mkr',
     prisNum: 4800000,
     byggnader: '6 rok ~170 m², bagarstuga, loge, ladugård',
-    status: 'aktiv',
+    status: 'parkerad',
     kategori: 'primär',
-    buddatum: 'Visning lör 14 nov',
+    buddatum: 'Borttagen från Hemnet 15 dec 2026',
     url: 'https://www.hemnet.se/bostad/gard-6rum-runhallen-heby-kommun-lund-203-21892310',
     flaggor: [
+      { text: 'Borttagen från Hemnet 15 dec 2026', typ: 'varning' },
       { text: 'Bra areal (31 ha)', typ: 'positiv' },
       { text: '10 ha åker + 15,5 ha skog', typ: 'positiv' },
       { text: 'Befintliga byggnader', typ: 'positiv' },
@@ -1142,7 +1144,7 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     },
     djupdyk: undefined,
     nastaSteg: [
-      { id: 'lu1', text: 'Boka visning 14 nov', done: false },
+      { id: 'lu1', text: 'Boka visning 14 nov', done: true },
       { id: 'lu2', text: 'Begär komplett prospekt', done: false },
       { id: 'lu3', text: 'Kontrollera skick på byggnader', done: false },
     ],
@@ -1438,11 +1440,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '4,0 Mkr (bud på helhet eller en fastighet)',
     prisNum: 4000000,
     byggnader: 'Obebyggd skog',
-    status: 'aktiv',
+    status: 'parkerad',
     kategori: 'primär',
-    buddatum: 'Anbudstiden 13 nov har passerat, utfall ej publicerat',
+    buddatum: 'Ludvig 404 efter budgivning, troligen såld',
     url: 'https://ludvig.se/fastigheter/gz9-gt8-skogsmark-om-55-ha-i-bro-norrtalje/',
     flaggor: [
+      { text: 'Ludvig 404 efter budgivning, troligen såld', typ: 'varning' },
       { text: 'Anbudstiden 13 nov har passerat, utfall ej publicerat', typ: 'varning' },
       { text: 'Stor areal (55,5 ha)', typ: 'positiv' },
       { text: 'Stockholms län', typ: 'positiv' },
@@ -2306,17 +2309,16 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     lan: 'Västmanlands län',
     ha: '92 (74 ha skog)',
     haNum: 92,
-    pris: '6,5 Mkr',
+    pris: '6,5 Mkr (högsta bud 8,2 Mkr)',
     prisNum: 6500000,
     byggnader: 'Två bostadshus',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'primär',
-    buddatum: 'Anbudsdag 14 dec 2026',
+    buddatum: 'Budgivning pågår, högsta bud 8,2 Mkr',
     saljartyp: 'Juridisk säljare',
     url: 'https://areal.se/fastighet/gard-med-skog-juridisk-saljare-vastmanland-fagersta/',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
-      { text: 'Anbudsdag 14 dec 2026', typ: 'info' },
+      { text: 'Budgivning pågår, högsta bud 8,2 Mkr – nu över taket (8 Mkr)', typ: 'varning' },
       { text: 'Juridisk säljare, kan köpas av juridisk person', typ: 'positiv' },
       { text: 'Stor areal (92 ha, varav 74 ha skog)', typ: 'positiv' },
       { text: 'Två bostadshus', typ: 'positiv' },
@@ -2333,7 +2335,8 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     nastaSteg: [
       { id: 'om1', text: 'Följ visning sön 22 nov kl 10', done: true },
       { id: 'om2', text: 'Begär komplett prospekt', done: false },
-      { id: 'om3', text: 'Följ anbud 14 dec 2026', done: false },
+      { id: 'om3', text: 'Följ anbud 14 dec 2026', done: true },
+      { id: 'om4', text: 'Följ budgivningen (högsta bud 8,2 Mkr, över taket)', done: false },
     ],
   },
   {
@@ -2633,11 +2636,12 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     byggnader: 'Obebyggd',
     status: 'aktiv',
     kategori: 'primär',
-    buddatum: 'Anbud 12 nov har passerat, utfall ej publicerat',
+    buddatum: 'Öppen budgivning, åter till salu 17 dec 2026',
     url: 'https://ludvig.se/fastigheter/gq9-vqf-egen-jaktmark-i-roslagen-113-ha-skog-med-narhet-till-stockholm/',
     flaggor: [
+      { text: 'Åter till salu hos Ludvig 17 dec 2026', typ: 'info' },
+      { text: 'Öppen budgivning', typ: 'info' },
       { text: 'Inom nytt tak (8 Mkr)', typ: 'info' },
-      { text: 'Anbud 12 nov har passerat, utfall ej publicerat', typ: 'varning' },
       { text: 'Stor areal (113 ha skog)', typ: 'positiv' },
       { text: 'Obebyggd skog', typ: 'info' },
       { text: 'Ludvig', typ: 'info' },
@@ -2654,6 +2658,7 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     nastaSteg: [
       { id: 'es1', text: 'Följ anbud 12 nov', done: true },
       { id: 'es2', text: 'Begär skogsbruksplan', done: false },
+      { id: 'es3', text: 'Följ öppen budgivning (åter till salu 17 dec)', done: false },
     ],
   },
   {
@@ -2749,8 +2754,8 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
   },
   {
     slug: 'somskars-skogen-sandviken',
-    namn: 'Sömskars skogen',
-    kommun: 'Sandviken',
+    namn: 'Skog i Järbo',
+    kommun: 'Sandviken (Järbo)',
     lan: 'Gävleborgs län',
     ha: '100 (skog)',
     haNum: 100,
@@ -2759,8 +2764,13 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     byggnader: 'Obebyggd skog',
     status: 'aktiv',
     kategori: 'sekundär',
-    url: 'https://www.hemnet.se/bostad/gard-sandvikens-kommun-somskars-skogen-21899382',
+    buddatum: 'Öppen budgivning (anbudsdag borttagen)',
+    url: 'https://www.hemnet.se/bostad/gard-sandvikens-kommun-skog-i-jarbo-21899382',
+    extraLankar: [
+      { etikett: 'Öppna Areal', url: 'https://areal.se/fastighet/gard-skog-och-vall-i-osterfabodarna-gavleborg-sandviken/' },
+    ],
     flaggor: [
+      { text: 'Öppen budgivning, anbudsdag borttagen', typ: 'info' },
       { text: 'Inom nytt tak (8 Mkr)', typ: 'info' },
       { text: 'Lägre prio / med försiktighet', typ: 'info' },
       { text: 'Gränsfall restid, ca 2,2 h från Stockholm', typ: 'info' },
@@ -2777,6 +2787,7 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     djupdyk: undefined,
     nastaSteg: [
       { id: 'ss1', text: 'Begär skogsbruksplan', done: false },
+      { id: 'ss2', text: 'Följ öppen budgivning', done: false },
     ],
   },
   {
@@ -2825,11 +2836,10 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '6,995 Mkr',
     prisNum: 6995000,
     byggnader: 'Hus 138 m²',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'primär',
     url: 'https://www.hemnet.se/bostad/gard-6rum-nykoping-sodermanland-nykopings-kommun-nikolai-nytorp-1-22069179',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: 'Ca 1 h 15 från Stockholm', typ: 'positiv' },
       { text: 'Hus 138 m²', typ: 'positiv' },
       { text: 'Bra areal (30,6 ha)', typ: 'positiv' },
@@ -2856,11 +2866,10 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '7,0 Mkr',
     prisNum: 7000000,
     byggnader: 'Hus från 1980',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'nara-primar',
     url: 'https://www.hemnet.se/bostad/villa-6rum-osteraker-vingakers-kommun-valltrand-2-21627100',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: 'Nära Låttern, möjligt strandskydd', typ: 'varning' },
       { text: 'Hus från 1980', typ: 'info' },
       { text: 'Ca 16 ha skog av 27,8 ha', typ: 'info' },
@@ -2889,11 +2898,10 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     pris: '6,5 Mkr',
     prisNum: 6500000,
     byggnader: 'Villa, ladugård ca 500 m², ridhus 20x40 och maskinhall',
-    status: 'ny',
+    status: 'aktiv',
     kategori: 'grobund',
     url: 'https://www.hemnet.se/bostad/gard-8rum-arsunda-sandvikens-kommun-stormursvagen-29-21720443',
     flaggor: [
-      { text: 'NY denna vecka', typ: 'info' },
       { text: '42 ha åker och hage, ingen skog', typ: 'info' },
       { text: 'Gränsfall restid, ca 2 h från Stockholm', typ: 'info' },
       { text: 'Villa, ladugård ca 500 m², ridhus 20x40 och maskinhall', typ: 'info' },
@@ -2909,6 +2917,52 @@ Boendekostnad börjar från noll – byggnader kräver renovering. Möjlighet at
     djupdyk: undefined,
     nastaSteg: [
       { id: 'sm29-1', text: 'Begär komplett prospekt', done: false },
+    ],
+  },
+  // ============================================================
+  // NYA OBJEKT 21 dec 2026
+  // ============================================================
+  {
+    slug: 'virkesrikt-satra-lernas-sandviken',
+    namn: 'Virkesrikt i Sätra (Lernäs)',
+    kommun: 'Sandviken (Lernäs)',
+    lan: 'Gävleborgs län',
+    ha: '41,6',
+    haNum: 41.6,
+    pris: '3,8 Mkr (prisidé)',
+    prisNum: 3800000,
+    byggnader: 'Inga (bar skog)',
+    status: 'ny',
+    kategori: 'sekundär',
+    buddatum: 'Anbudsdag måndag 18 januari 2027',
+    url: 'https://areal.se/fastighet/skog-virkesrikt-i-satra-gavleborg-sandviken/',
+    extraLankar: [
+      { etikett: 'Öppna Hemnet', url: 'https://www.hemnet.se/bostad/gard-sandvikens-kommun-lernas-22105563' },
+    ],
+    flaggor: [
+      { text: 'NY denna vecka', typ: 'info' },
+      { text: 'Anbudsdag måndag 18 januari 2027', typ: 'info' },
+      { text: 'Gränsfall restid, ca 2 h 10 min från Stockholm', typ: 'info' },
+      { text: 'Egen udde i Storsjön (strandskydd)', typ: 'varning' },
+      { text: 'Bar skog utan bostad', typ: 'varning' },
+      { text: '36,5 ha produktiv skog, liten del åker', typ: 'info' },
+      { text: 'Glesbygd/förvärvstillstånd för juridisk person kontrolleras', typ: 'varning' },
+      { text: 'Areal', typ: 'info' },
+    ],
+    kalkyl: {
+      kopfasPerHh: beraknaKopfas(3800000),
+      rekommenderadVA: 'övre',
+      vaKostnadPerHh: { sparsamt: 168, bas: 218, ovre: 293 },
+      manadskostnadBas: beraknaManadskostnadBas(3800000),
+      manadskostnadStress: beraknaManadskostnadStress(3800000),
+      noter: 'Egen udde i Storsjön – strandskydd. Övre VA (MRV+P). Obebyggd, bygg från scratch.',
+    },
+    djupdyk: undefined,
+    nastaSteg: [
+      { id: 'vs1', text: 'Följ anbud mån 18 jan 2027', done: false },
+      { id: 'vs2', text: 'Begär skogsbruksplan', done: false },
+      { id: 'vs3', text: 'Kontrollera förvärvstillstånd för juridisk person', done: false },
+      { id: 'vs4', text: 'Verifiera strandskydd vid Storsjön', done: false },
     ],
   },
 ];
